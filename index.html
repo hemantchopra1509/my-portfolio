@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hemant Chopra | Senior Flutter Developer</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        h1, h2, h3 { font-family: 'Poppins', sans-serif; }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: 0.3s;
+        }
+        .glass-card:hover {
+            transform: translateY(-10px);
+            border-color: #38bdf8;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #0ea5e9, #6366f1);
+            transition: 0.3s;
+        }
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(14, 165, 233, 0.4);
+        }
+
+        .timeline-dot::before {
+            content: '';
+            position: absolute;
+            left: -41px;
+            top: 5px;
+            width: 16px;
+            height: 16px;
+            background: #38bdf8;
+            border-radius: 50%;
+            border: 4px solid #0f172a;
+            z-index: 10;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold">
+                <span class="text-sky-400">dev</span> HemantChopra()
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-sky-400 transition">About</a>
+                <a href="#experience" class="hover:text-sky-400 transition">Experience</a>
+                <a href="#projects" class="hover:text-sky-400 transition">Projects</a>
+                <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex items-center pt-20 px-6">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <div class="mb-4 text-sky-400 font-bold uppercase text-sm tracking-widest">Senior Flutter Developer</div>
+                <h1 class="text-6xl font-bold mb-6 leading-tight">Hemant <span class="gradient-text">Chopra</span></h1>
+                <p class="text-slate-400 text-lg mb-8 leading-relaxed">
+                    With nearly **4.2 years** of specialized experience in mobile development, I architect high-performance Flutter solutions that bridge cutting-edge technology with seamless user experiences.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" class="btn-primary px-8 py-4 rounded-xl font-bold">Hire Me</a>
+                    <a href="#projects" class="border border-slate-700 hover:bg-slate-800 px-8 py-4 rounded-xl font-bold transition">View Portfolio</a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="glass-card p-10 rounded-3xl relative z-10">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-sky-500/20 flex items-center justify-center">
+                            <i data-lucide="map-pin" class="text-sky-400"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase tracking-widest">Location</p>
+                            <p class="font-bold">Ludhiana, Punjab </p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-indigo-500/20 flex items-center justify-center">
+                            <i data-lucide="briefcase" class="text-indigo-400"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase tracking-widest">Current Role</p>
+                            <p class="font-bold">Senior Software Engineer </p>
+                            <p class="text-sm text-slate-400">Ultivic Pvt Ltd </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-sky-500/10 rounded-full blur-3xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 bg-slate-900/40">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8">Technical <span class="text-sky-400">Leadership</span></h2>
+            <p class="text-slate-400 text-lg mb-12 leading-relaxed max-w-3xl mx-auto">
+                As a Technical Lead, I've orchestrated end-to-end product lifecycles, managing cross-functional teams while directly engaging with clients to translate complex requirements into scalable architectures[cite: 31].
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="glass-card p-6">
+                    <h3 class="text-3xl font-bold text-sky-400">4.2+</h3>
+                    <p class="text-xs text-slate-500 uppercase mt-2">Years Exp </p>
+                </div>
+                <div class="glass-card p-6">
+                    <h3 class="text-3xl font-bold text-indigo-400">35%</h3>
+                    <p class="text-xs text-slate-500 uppercase mt-2">Latency Cut </p>
+                </div>
+                <div class="glass-card p-6">
+                    <h3 class="text-3xl font-bold text-purple-400">99.9%</h3>
+                    <p class="text-xs text-slate-500 uppercase mt-2">Crash-Free </p>
+                </div>
+                <div class="glass-card p-6">
+                    <h3 class="text-3xl font-bold text-emerald-400">40+</h3>
+                    <p class="text-xs text-slate-500 uppercase mt-2">Languages </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-16 text-center">Work <span class="text-sky-400">History</span></h2>
+            <div class="space-y-12 border-l-2 border-slate-800 ml-4 pl-10 relative">
+                
+                <div class="relative timeline-dot">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold">Senior Software Engineer </h3>
+                        <span class="text-xs font-mono text-slate-500">AUG 2025 — PRESENT </span>
+                    </div>
+                    <p class="text-sky-400 font-medium mb-4">Ultivic Pvt Ltd [cite: 55]</p>
+                    <ul class="text-slate-400 text-sm space-y-3 list-disc list-inside">
+                        <li>Engineered background Isolates for real-time transcription & BLE Meta glasses integration[cite: 57].</li>
+                        <li>Built unified Stripe/Apple subscription system with memory-optimized pipelines[cite: 58].</li>
+                    </ul>
+                </div>
+
+                <div class="relative timeline-dot">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold">Team Lead </h3>
+                        <span class="text-xs font-mono text-slate-500">DEC 2024 — AUG 2025 </span>
+                    </div>
+                    <p class="text-indigo-400 font-medium mb-4">Ozvid Technologies </p>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Flutter Lead delivering high-performance cross-platform apps through clean architecture and intuitive UX[cite: 51]. Mentored engineering teams to adopt advanced workflows[cite: 33].
+                    </p>
+                </div>
+
+                <div class="relative timeline-dot">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold">Senior Software Engineer </h3>
+                        <span class="text-xs font-mono text-slate-500">AUG 2023 — NOV 2024 </span>
+                    </div>
+                    <p class="text-slate-300 font-medium mb-4">SachTech Solution Pvt. Ltd.</p>
+                    <p class="text-slate-400 text-sm">
+                        Implemented multi-gateway payment systems (Stripe, RazorPay) and integrated Agora SDK for real-time audio/video communication[cite: 44, 46].
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 px-6 bg-slate-900/30">
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-4xl font-bold mb-16 text-center">
+            Technical <span class="gradient-text">Expertise</span>
+        </h2>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Flutter -->
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4">
+                <img src="https://cdn.simpleicons.org/flutter/46D1FD" class="w-10 h-10" />
+                <div>
+                    <h3 class="font-semibold text-white">Flutter</h3>
+                    <p class="text-sm text-slate-400">Cross-platform app development</p>
+                </div>
+            </div>
+
+            <!-- Dart -->
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4">
+                <img src="https://cdn.simpleicons.org/dart/0175C2" class="w-10 h-10" />
+                <div>
+                    <h3 class="font-semibold text-white">Dart</h3>
+                    <p class="text-sm text-slate-400">Core programming language</p>
+                </div>
+            </div>
+
+            <!-- Firebase -->
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4">
+                <img src="https://cdn.simpleicons.org/firebase/FFCA28" class="w-10 h-10" />
+                <div>
+                    <h3 class="font-semibold text-white">Firebase</h3>
+                    <p class="text-sm text-slate-400">Auth, Firestore, Push Notifications</p>
+                </div>
+            </div>
+
+            <!-- Azure -->
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4">
+                <i data-lucide="Cloud" class="text-orange-400 w-10 h-10"></i>
+                <div>
+                    <h3 class="font-semibold text-white">Azure</h3>
+                    <p class="text-sm text-slate-400">Cloud authentication & services</p>
+                </div>
+            </div>
+
+            <!-- Stripe -->
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4">
+                <img src="https://cdn.simpleicons.org/stripe/635BFF" class="w-10 h-10" />
+                <div>
+                    <h3 class="font-semibold text-white">Stripe</h3>
+                    <p class="text-sm text-slate-400">Payment gateway integration</p>
+                </div>
+            </div>
+
+            <!-- Razorpay -->
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4">
+                <img src="https://cdn.simpleicons.org/razorpay/02042B" class="w-10 h-10 bg-white rounded" />
+                <div>
+                    <h3 class="font-semibold text-white">Razorpay</h3>
+                    <p class="text-sm text-slate-400">India payment gateway</p>
+                </div>
+            </div>
+            
+
+            <!-- Git -->
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4">
+                <img src="https://cdn.simpleicons.org/git/F05032" class="w-10 h-10" />
+                <div>
+                    <h3 class="font-semibold text-white">Git</h3>
+                    <p class="text-sm text-slate-400">Version control & collaboration</p>
+                </div>
+            </div>
+
+            <!-- WebSockets -->
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4">
+                <img src="https://cdn.simpleicons.org/socketdotio/010101" class="w-10 h-10" />
+                <div>
+                    <h3 class="font-semibold text-white">WebSockets</h3>
+                    <p class="text-sm text-slate-400">Real-time communication</p>
+                </div>
+            </div>
+
+            <!-- Agora -->
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4">
+                <img src="https://cdn.simpleicons.org/agora/099DFD" class="w-10 h-10" />
+                <div>
+                    <h3 class="font-semibold text-white">Agora</h3>
+                    <p class="text-sm text-slate-400">Audio & video streaming SDK</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="projects" class="py-24 px-6 bg-slate-900/40">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-4 text-center">Featured <span class="text-sky-400">Projects</span></h2>
+            <p class="text-slate-500 text-center mb-16 max-w-2xl mx-auto">A look at some of the high-impact mobile applications I've architected and delivered.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl flex flex-col">
+                    <div class="mb-6"><i data-lucide="glasses" class="text-sky-400 w-10 h-10"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Captify Glass [cite: 62]</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-6 flex-grow">
+                        Smart glasses companion app providing live captions and translation across multiple languages in real-time[cite: 66, 68].
+                    </p>
+                    <div class="flex gap-2 text-[10px] font-mono uppercase tracking-tighter text-slate-500">
+                        <span>#Flutter</span><span>#BLE</span><span>#Transcription</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-8 rounded-2xl flex flex-col">
+                    <div class="mb-6"><i data-lucide="briefcase" class="text-indigo-400 w-10 h-10"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Platform You [cite: 79]</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-6 flex-grow">
+                        Commission-free platform for freelancers with instant booking and secure payment processing[cite: 81, 84].
+                    </p>
+                    <div class="flex gap-2 text-[10px] font-mono uppercase tracking-tighter text-slate-500">
+                        <span>#Payments</span><span>#Stripe</span><span>#Freelance</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-8 rounded-2xl flex flex-col">
+                    <div class="mb-6"><i data-lucide="heart-pulse" class="text-purple-400 w-10 h-10"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Milo Care+ [cite: 105]</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-6 flex-grow">
+                        Comprehensive healthcare app integrating genetic testing, epigenetic analysis, and personalized medicine[cite: 106].
+                    </p>
+                    <div class="flex gap-2 text-[10px] font-mono uppercase tracking-tighter text-slate-500">
+                        <span>#HealthTech</span><span>#API</span><span>#Security</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6">Let's Connect</h2>
+            <p class="text-slate-400 mb-12 max-w-xl mx-auto">
+                I am passionate about solving complex technical challenges and driving product success through strategic thinking[cite: 34].
+            </p>
+            
+            <div class="glass-card p-10 rounded-3xl grid md:grid-cols-2 gap-8 text-left">
+                <div>
+                    <h4 class="text-sky-400 font-bold uppercase text-xs tracking-widest mb-4">Direct Contact</h4>
+                    <p class="text-xl font-bold mb-2">hemantchopra1509@gmail.com [cite: 5]</p>
+                    <p class="text-slate-400">+91 9115183007 [cite: 3]</p>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-sky-400 font-bold uppercase text-xs tracking-widest mb-4">Services</h4>
+                    <div class="flex items-center gap-3 text-sm text-slate-300">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-sky-400"></i> Flutter App Architecture
+                    </div>
+                    <div class="flex items-center gap-3 text-sm text-slate-300">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-sky-400"></i> Real-time Engagement (Agora)
+                    </div>
+                    <div class="flex items-center gap-3 text-sm text-slate-300">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-sky-400"></i> IoT & BLE Integration
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center border-t border-white/5 text-slate-600 text-sm">
+        <p>© 2026 Hemant Chopra[cite: 28]. All Rights Reserved.</p>
+        <p class="mt-2">MCA, Punjab University </p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        ScrollReveal().reveal('.glass-card', { interval: 150, distance: '20px', origin: 'bottom' });
+        ScrollReveal().reveal('.timeline-dot', { interval: 200, distance: '30px', origin: 'left' });
+    </script>
+
+</body>
+</html>
